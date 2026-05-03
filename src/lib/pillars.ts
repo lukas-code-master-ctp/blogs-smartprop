@@ -1,0 +1,88 @@
+import type { PillarArticle } from './types'
+
+export const PILLARS: PillarArticle[] = [
+  {
+    id: '1',
+    title: '¿Qué es el ROL de una propiedad y para qué sirve?',
+    keyword: 'qué es el ROL de una propiedad Chile',
+    audience: 'Propietarios',
+    angle: 'Educativo',
+  },
+  {
+    id: '2',
+    title: 'Cómo revisar los gravámenes de una propiedad antes de comprar',
+    keyword: 'revisar gravámenes de una propiedad Chile',
+    audience: 'Inversionistas',
+    angle: 'Guía práctica',
+  },
+  {
+    id: '3',
+    title: 'Certificado de dominio vigente: qué es, cómo obtenerlo y cuánto demora',
+    keyword: 'certificado de dominio vigente Chile',
+    audience: 'Corredores',
+    angle: 'Guía práctica',
+  },
+  {
+    id: '4',
+    title: 'Due diligence inmobiliario en Chile: la checklist completa',
+    keyword: 'due diligence inmobiliario Chile checklist',
+    audience: 'Inversionistas',
+    angle: 'Guía práctica',
+  },
+  {
+    id: '5',
+    title: 'PropTech en Chile: cómo la tecnología está cambiando el mercado inmobiliario',
+    keyword: 'proptech Chile mercado inmobiliario tecnología',
+    audience: 'Todos',
+    angle: 'Tendencias',
+  },
+  {
+    id: '6',
+    title: 'Qué documentos necesitas para vender una propiedad en Chile en 2025',
+    keyword: 'documentos necesarios para vender casa Chile',
+    audience: 'Propietarios',
+    angle: 'Guía práctica',
+  },
+  {
+    id: '7',
+    title: 'Cómo gestionar múltiples propiedades sin perder el control de la documentación',
+    keyword: 'gestionar documentación múltiples propiedades digitalmente',
+    audience: 'Corredores',
+    angle: 'Operacional',
+  },
+  {
+    id: '8',
+    title: 'Inversión en bienes raíces en Chile: indicadores clave antes de comprar',
+    keyword: 'inversión inmobiliaria Chile indicadores UF IPC',
+    audience: 'Inversionistas',
+    angle: 'Análisis',
+  },
+  {
+    id: '9',
+    title: 'Contribuciones de bienes raíces: cómo saber si una propiedad tiene deudas',
+    keyword: 'cómo saber si una propiedad tiene deudas Chile',
+    audience: 'Compradores',
+    angle: 'Educativo',
+  },
+  {
+    id: '10',
+    title: 'Errores comunes al comprar una propiedad sin revisar los títulos',
+    keyword: 'errores comprar propiedad sin revisar títulos Chile',
+    audience: 'Compradores',
+    angle: 'Preventivo',
+  },
+  {
+    id: '11',
+    title: 'Qué es el Conservador de Bienes Raíces y cómo interactuar con él digitalmente',
+    keyword: 'Conservador de Bienes Raíces Chile online',
+    audience: 'Todos',
+    angle: 'Educativo',
+  },
+  {
+    id: '12',
+    title: 'El futuro del corredor de propiedades: productividad, automatización y tecnología',
+    keyword: 'futuro corredor de propiedades automatización tecnología',
+    audience: 'Corredores',
+    angle: 'Tendencias',
+  },
+]
