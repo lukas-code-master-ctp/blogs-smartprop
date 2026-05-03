@@ -18,7 +18,7 @@ export async function POST(request: Request) {
     )
   }
 
-  const input = { keyword: body.keyword, audience: body.audience, angle: body.angle }
+  const input = { keyword: body.keyword, audience: body.audience, angle: body.angle, titulo: (body as any).titulo }
 
   let openRouterResponse: Response
   try {

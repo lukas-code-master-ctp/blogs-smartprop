@@ -30,6 +30,7 @@ export interface FormInput {
   keyword: string
   audience: string
   angle: string
+  titulo?: string
 }
 
 export interface PillarArticle {

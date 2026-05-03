@@ -113,11 +113,19 @@ Responde ÚNICAMENTE con un objeto JSON válido con esta estructura exacta. Sin 
 }
 
 export function buildUserPrompt(
-  input: Pick<GenerateRequest, 'keyword' | 'audience' | 'angle'>,
+  input: Pick<GenerateRequest, 'keyword' | 'audience' | 'angle'> & { titulo?: string },
 ): string {
-  return `Genera el contenido completo para SmartProp con estos parámetros:
+  const lines = [
+    'Genera el contenido completo para SmartProp con estos parámetros:',
+    '',
+    `Keyword principal: ${input.keyword}`,
+    `Audiencia objetivo: ${input.audience}`,
+    `Ángulo del artículo: ${input.angle}`,
+  ]
 
-Keyword principal: ${input.keyword}
-Audiencia objetivo: ${input.audience}
-Ángulo del artículo: ${input.angle}`
+  if (input.titulo?.trim()) {
+    lines.push(`Título sugerido (úsalo como base para el H1): ${input.titulo}`)
+  }
+
+  return lines.join('\n')
 }
